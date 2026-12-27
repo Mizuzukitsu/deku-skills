@@ -1,6 +1,6 @@
 ---
 name: deku
-description: Design a change and prepare verified drafts, resume work, run a Retrospective or find earlier decisions.
+description: Design and deliver changes, review PR stacks, resume work, run a Retrospective or find earlier decisions.
 disable-model-invocation: true
 ---
 
@@ -21,6 +21,7 @@ For status, a Retrospective or another return, use the workflow named in the mat
 | Request | Workflow |
 |---|---|
 | Decide whether to make a change, work on it or revise the user's own PR | [Feature](workflows/feature/workflow.md) |
+| Review PRs (PR links alone imply review) | [PR Review](workflows/pr-review/workflow.md) |
 
 Ask for a clue if the task or workflow is unclear. Load only the matching workflow.
 
