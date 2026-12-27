@@ -1,19 +1,15 @@
 # Recover the work
 
-## Reconcile the plan
+## Account for evidence
 
-Start with the saved progress. Compare assignments and integration records with the actual Git branches, revisions and working changes. Check the user's actual answers and conditions against the current work.
+For each check, review and finding, compare the original inputs with the current ones, including exact revisions and shared inputs. Trace each change through related work, across repositories and through the evidence for how changes interact.
 
-If work could have reached the Git host, [reconcile host state](../workflows/feature/observe-pr/step.md) for every planned PR, including any missing from the records. Use current evidence or permitted reads. Investigate discrepancies without changing the work.
+Distinguish current, superseded, renewed and missing results in the verification record. Identify which checks and review conclusions no longer apply. Reuse a result only if its relevant inputs are unchanged and it still meets project requirements. Flag required checks that still lack a passing result.
 
-Match checks, reviews and findings to the revisions and shared inputs they cover. Distinguish current, superseded, renewed and missing results. Keep exact identifiers and evidence in the [workspace](workspace.md), even when the answer is brief.
+Return the affected work and evidence gaps to the workflow. Follow its next step within the user's permission.
 
 ## Status only
 
-Explain what's complete, what remains, which permission still applies and on what conditions. Say where work stopped, why if known and what to do next. Identify gaps. After an interruption, tell the user if the cause is unknown and warn that unsaved work may have been lost.
+Report what's complete, what remains, gaps in the evidence and which permissions and conditions still apply. Say where work stopped, why if known and what to do next. After an interruption, say if the cause is unknown and warn that unsaved work may have been lost.
 
-Answer and stop. Leave assignments, outstanding checks, corrections and PR updates untouched.
-
-## Continue on request
-
-Continue design or planning from the saved decisions without requiring execution permission. Resume execution only for unfinished work covered by still-valid [permission](../workflows/feature/plan/permission.md). If the head, target or a shared input changed, [reassess coverage](../workflows/feature/correct/step.md#renew-affected-evidence) before relying on earlier results.
+Stop after answering. Leave assignments, outstanding checks, corrections and remote work untouched.

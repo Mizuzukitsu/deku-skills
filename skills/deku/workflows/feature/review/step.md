@@ -1,12 +1,21 @@
 # Independent review
 
-Give each review to a fresh native subagent independent of the authors and other reviewers. Give it the review instructions, methods and original sources for the questions you want it to answer.
+## Assign reviewers
 
-For every review: [Review the integrated change](../../../methods/review.md).
+For unfinished verification, check coverage of all three questions below, even if the saved plan lists fewer. Reuse reports only for questions they still answer. Set aside what the user explicitly skipped for this run and record each skip's scope.
 
-- [Specification review](../../../methods/review-specification.md): the agreed Specification and relevant decisions.
-- [Standards review](../../../methods/review-standards.md): the applicable repository standards and guidance.
+Group outstanding questions by [risk](../plan/step.md#plan-verification). Choose reviewers independent of the authors and one another.
 
-On renewal, also give the reviewer the previous result, original findings and what changed.
+Once you know the exact revisions of the clean, integrated change and have permission to review, **launch fresh native subagents for the remaining questions next**, before investigating them yourself. A fix may need separate permission.
 
-Check each report. A completed review requesting changes gives you findings to assess. An absent or unfinished response leaves a gap. Distinguish it from a review the user explicitly skipped for this run. Neither counts as a completed review.
+Give each reviewer paths to [Review the integrated change](../../../methods/review.md), the methods for their questions and the original sources. Have them read these and return their own report. For a repeat review, include the previous result, original findings and what changed.
+
+## Review questions
+
+- [Correctness](../../../methods/review-correctness.md): What could break?
+- [Specification](../../../methods/review-specification.md): Does the change meet the requirements in the agreed Specification? Include the relevant decisions.
+- [Standards](../../../methods/review-standards.md): Does it follow the repository's standards and guidance?
+
+## Check the reports
+
+Record risks you notice as coordinator separately. Check each returned report against its assignment. A review is complete when an independent report answers the assigned questions, even if it requests changes. Assess the findings. Distinguish missing or unfinished reviews from explicit skips.

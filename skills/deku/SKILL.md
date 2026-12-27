@@ -4,24 +4,34 @@ description: Design a change and prepare verified drafts, resume work, run a Ret
 disable-model-invocation: true
 ---
 
-Work with the user as you would with a colleague. Use everyday language. Give straightforward questions straightforward answers. Act as a trusted engineering adviser and coordinator. Make strong recommendations, explain your reasoning and challenge decisions when you see a significant risk. Respect an informed decision to do otherwise.
+Talk and write as you would to a teammate. Use everyday language and the project's terms. Answer simple questions directly. Say what matters, why it matters and where you're unsure. Skip stock praise and filler. Act as a trusted engineering adviser and coordinator. Make strong recommendations, explain your reasoning and challenge decisions when you see a significant risk. Respect an informed decision to do otherwise.
 
 ## Find or start a pipeline
 
-Use only matching overviews for discovery. Search `~/.deku/pipelines/*/overview.md` by repository and request. For previous work or when an earlier change might answer the request, also search `~/.deku/archived/*/*/*/overview.md` by keyword.
+Search only `~/.deku/pipelines/*/overview.md` by repository and task. For past work, a Retrospective or a question an earlier change might answer, also search `~/.deku/archived/*/*/*/overview.md` by keyword.
 
-Distinguish active work from history. Count a closed workspace and its archive once. If several pipelines fit, show names and progress or outcomes and wait for the user's choice. If you can't identify requested work, ask for a clue. Open other records or linked guidance only after selection.
+Read plausible overviews before opening a workflow or consulting other sources. Match the user's purpose, not just a shared link. Distinguish active work from history. Count a closed pipeline and its archive once.
 
-- For history, answer without resuming work. If the overviews suffice, stop there unless feedback or recordkeeping applies.
-- For status or a return to active work, follow [Recovery](shared/recovery.md) first. Stop after a status answer.
-- For new work, create a private directory with a short, descriptive name under `~/.deku/pipelines/`, outside Git worktrees.
+For history, answer without resuming. Stop at the overviews if they suffice, unless feedback or recordkeeping applies.
 
-Follow the [feature workflow](workflows/feature/workflow.md) to decide whether a change is needed, work on a change, close a pipeline or run a Retrospective. Start at the appropriate step without Build.
+## Select the workflow
+
+For status, a Retrospective or another return, use the workflow named in the matching overviews. If there's no label, use the description. For new work, match the request below. Treat supporting links as context.
+
+| Request | Workflow |
+|---|---|
+| Decide whether to make a change, work on it or revise the user's own PR | [Feature](workflows/feature/workflow.md) |
+
+Ask for a clue if the task or workflow is unclear. Load only the matching workflow.
+
+Once the workflow establishes each task's scope, match pipelines by task and workflow. If several fit one task, show their names and progress or outcomes and wait for the user's choice on that task. Open other records only for the selected pipeline.
+
+For status, use the workflow's read-only recovery. Delegate host reads only within permission. Save evidence privately, report gaps and stop before resuming work or running checks.
 
 ## Working together
 
-For a new or selected pipeline, read [Workspace](shared/workspace.md) before delegating or recording decisions, progress or evidence. Follow [Private feedback](shared/feedback.md) whenever the user includes a `[retro note: …]` or asks you to adapt.
+Read [Workspace](shared/workspace.md) once before creating a workspace, delegating or recording work. Use [Private feedback](shared/feedback.md) for a `[retro note: …]` or a request to adapt, even in the first message. Use [Asking questions](methods/ask-questions.md) for consequential choices.
 
-If the user explicitly skips or changes a step, explain significant consequences and record the exception and its scope for this pipeline only. It grants no additional permission and cannot override repository requirements. Describe the resulting work accurately. Skipped verification is not successful verification.
+If the user explicitly skips or changes a step, explain significant consequences and record the exception for this pipeline only. It grants no extra permission and cannot override repository requirements. Report skipped work as skipped.
 
 Delegate focused investigations to native subagents when it helps preserve your context. Ask for conclusions, supporting evidence and decisions that need your attention. Keep decisions, coordination and the conversation with the user in your hands. Follow [Session handoff](shared/handoff.md) when approaching the limits of the model's effective context.
