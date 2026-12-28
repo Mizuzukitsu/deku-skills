@@ -2,9 +2,13 @@
 
 ## Reconcile the plan
 
-Start with the saved progress. Compare assignments and integration records with Git branches, revisions and working changes. Check the user's actual answers and conditions against the current Specification, PR plan and work.
+[Start from the checkpoint](../../shared/recovery.md#start-from-the-checkpoint). Compare the user's answers and conditions with the actual scope and work. Consult the current Specification and PR plan only as needed.
 
-If work could have reached the Git host, [check host state](observe-pr/step.md) for every planned PR, including any missing from the records. Reuse current evidence and fill gaps with permitted reads.
+Compare assignments and integration records with Git branches, revisions and working changes.
+
+If work could have reached the Git host, [check host state](observe-pr/step.md) for every planned PR, including any missing from the records. Reuse current evidence and fill gaps with permitted reads. A head or target that differs from the record requires delegated investigation within permission, even if local Git matches the host.
+
+For a status investigation, ask what the host evidence alone establishes. Explicitly leave local comparisons out of the assignment. [Record the assignment and link the original reply](../../shared/workspace.md#what-reached-each-agent).
 
 [Account for evidence](../../shared/recovery.md#account-for-evidence). For status only, [answer and stop](../../shared/recovery.md#status-only).
 

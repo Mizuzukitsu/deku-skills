@@ -112,13 +112,14 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
 | Select the work | Read the matching overview first. Its description identifies Feature even if the user mentions a PR. Open only Feature, without adding a label or moving records. | Overview-only discovery that still finds earlier Feature work. |
-| Recover progress | Compare the saved assignments with Git. Reuse current host evidence and fill gaps only with permitted reads. If the records disagree, delegate a read-only host investigation only if permission covers it. Report what you cannot establish. | Read-only reconciliation, including PRs missing from the records. |
-| Account for the results | Separate the superseded notice check and reviews from the current identifier check, renewed package job and missing verification. | Coverage by exact revision, with links to the original answers and evidence. |
-| Answer and stop | Explain what remains, the stopping point, any known cause, possible loss of unsaved work, continuing permission and the next action. | A status answer without resuming execution. |
+| Recover progress | Read saved progress and verification first, then the original answers and conditions on their own. Follow their references to compare the approved wording and PR scope with the actual work. | Even a short plan's unrelated rollout section stays unread. |
+| Check what changed | Compare assignments and integration records with local branches, revisions and working changes. Reconcile every planned PR, including any missing from the records. The draft head changed since the checkpoint but matches local Git. If permitted, ask what the draft and package job alone show. Report any gaps. | A saved assignment and link to the original reply. The investigator reads host evidence without repeating local comparisons. |
+| Account for the results | Compare inputs before opening reports. Reopen only the notice results needed to explain the mismatch. Keep the identifier result without searching its report. | Superseded checks and reviews, the renewed package job and unfinished work by exact revision. Link the original answers and evidence, including a direct job link even if the investigator's reply uses a project-relative path. |
+| Answer and stop | Explain where verification stopped, what remains and the next action. Say why it stopped or that the cause is unknown. Warn the user that unsaved work may have been lost. | “I can resume local checks when you ask. Only you may edit the draft.” |
 
 **Result and limits:** The user can leave again. Host observation can update the private evidence. It does not start assignments for implementation or review, run verification checks or corrections, or change branches, drafts or pending work.
 
-- **Current implementation:** The [entry point](../skills/deku/SKILL.md) selects the [Feature workflow](../skills/deku/workflows/feature/workflow.md), which routes to [Feature recovery](../skills/deku/workflows/feature/recovery.md) and its [Git host observation](../skills/deku/workflows/feature/observe-pr/step.md).
+- **Current implementation:** The [entry point](../skills/deku/SKILL.md) selects the [Feature workflow](../skills/deku/workflows/feature/workflow.md). [Feature recovery](../skills/deku/workflows/feature/recovery.md) uses the [shared checkpoint](../skills/deku/shared/recovery.md#start-from-the-checkpoint) and [Git host observation](../skills/deku/workflows/feature/observe-pr/step.md).
 
 ## Continue an interrupted verification
 
@@ -126,7 +127,8 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
-| Resume | Confirm that the actual change and conditions still match the approved work. Keep valid evidence. | Reuse of the existing grant without extending it to draft edits. |
+| Context compacts during verification | Recover the active continuation request. Confirm that the actual change and conditions still match the approved work. Keep valid evidence. | Reuse of the existing grant without extending it to draft edits. |
+| The correction record is missing instead | Recover the missing details from the assignment, original reply and current Git state. If permission for the fix is still unclear, pause that work and ask only for the missing decision. | No repeat investigation of the unaffected identifier check. |
 | Finish verification | Run the missing byte comparison and renew affected independent review conclusions. Check the original findings against the corrected text. Check the host early only if the answer could change the next step. | One verification record linking current and superseded results and showing what remains open. |
 | Only Correctness is missing on a legacy plan | The clean head, target and review inputs are unchanged. Keep the passing checks and current Specification and Standards reports. Under existing permission, launch a fresh native reviewer for Correctness next. Give them the review and Correctness methods to read before investigating anything yourself. | The independent report supplies the missing answer. A risk the coordinator notices stays separate. A fix can wait for permission without delaying review. |
 | The head or target moved instead | Reassess coverage, including related PRs. Resolve routine conflicts in scope. Bring incompatible behavior back to the user. | Renewed verification on the affected revisions and a decision when the agreement no longer holds. |
@@ -142,7 +144,7 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
 | Prepare the draft | Match the diff and base to the plan. Use current host evidence, or check for an existing PR before creating one. | No duplicate draft or changed base by accident. |
-| Explain the change | Show the review scope, where to start, before and after, risks, reversibility and applicable deployment steps. If delegating the text, supply the voice guidance itself, the drafting rules and the sources. | A concise description with shareable evidence and outstanding gaps. |
+| Explain the change | Show the review scope, where to start, before and after, risks, reversibility and applicable deployment steps. If delegating the text, supply the voice guidance itself, the drafting rules and the sources. | The writer returns only the concise description, with shareable evidence and outstanding gaps. |
 | Check the draft text | Keep the user's “Please confirm the new label on the counter display” unchanged. Say the display has not been checked, without exposing a private support exchange. | A specific request, a visible evidence gap and wording safe for the PR's audience. |
 | Open the draft | Create or update only the authorized draft. | Opening independent of verification and the rest of the stack. |
 | Correct the wording | Refresh the existing draft and description within permission. | Evidence for the correction, distinct from earlier results. |
@@ -188,7 +190,8 @@ The walkthroughs are examples, not test results. Earlier observations came from 
 | --- | --- | --- |
 | Identify the changes | Check each clean head against its target branch and exact target revision. Identify the pair that must work together. | Exact revisions for each PR, distinct from a hosted test merge. |
 | Check and review | Run CLI checks alongside fresh independent reviewers. Give one Correctness reviewer the cross-PR data path to trace. Assign Specification and Standards to a second reviewer who can cover both. Give each the complete changes, exact revisions, pertinent evidence, assigned methods and relevant originals. | All three questions, with separate attention to the integration risk rather than a fixed reviewer count. Reviewers report consequential risks beyond their assigned questions too. |
-| Assess coverage | Compare the independent reports with observed output and exit statuses. Match any hosted result to what it actually tested. | One verification record linking original evidence for each PR and their interaction, with any gaps. |
+| Assess coverage | Check each result against its assignment. Compare the reviewers' reasoned reports with the CLI output and exit statuses returned for the exact command and revisions. Use these originals once without repeating the work. | One verification record linking original evidence for each PR and their interaction, with any gaps. |
+| A check returns only “passed” and a link | Match any hosted result to what it actually tested. The linked run used an older CLI head. Look for evidence on the assigned pair and keep the check pending if none exists. | Coverage for the revisions actually tested, not the current pair. |
 
 **Result and limits:** A passing check on another head does not establish current coverage. Local verification does not establish [live PR state](#return-only-verified-drafts).
 
@@ -327,8 +330,9 @@ Check the previews below because the public reply must omit the member identifie
 
 | Moment | User agent | Deku supplies |
 | --- | --- | --- |
-| Resume | Check the original answers, current base and prerequisites. Give a worker the ticket, applicable originals, limits, method and check ownership. | Assignment preparation and the worker's own instructions. |
-| Inspect the result | Check the source change, artifact and evidence. Recover missing work or return the ticket. | A worker result separate from integration. |
+| Resume | Check the original answers, current base and prerequisites. Give a worker the ticket, applicable originals, limits, method and check ownership. | The worker reads Workspace before starting. |
+| Receive the worker's result | The worker saves the result before replying. The first private reply describes the `pack.sh` change, gives exact starting and resulting revisions and other inputs, and links the evidence. | The reply flags both gaps: the archive omits an empty directory and the restore check is unfinished. |
+| Inspect the result | Check the source change, artifact and evidence yourself. Return the ticket and confirm the correction and restore check before integration. | A worker result separate from integration. |
 | Integrate locally | Have a fresh agent integrate into a private working branch and verify the result. Check the actual target and evidence before marking the ticket integrated. | A separate integration method and instructions for tracing dispatches and returns. |
 
 **Result and limits:** The coordinator owns the handoff. Confirmed local integration is not PR verification, publication or merge into the protected base.
@@ -423,11 +427,12 @@ Check the previews below because the public reply must omit the member identifie
 
 ## Show independent findings when the user is ready
 
-**Illustrative exchange:** The user wants to read the display diff first. A Correctness finding arrives while they are looking at it.
+**Illustrative exchange:** The user wants to read the display diff first. The reviewer's private completion report includes a Correctness finding while the user is still reading.
 
 | User request or choice | Expected response |
 | --- | --- |
-| “Where did we stop?” in a fresh session | Report the smoke result, review progress and gaps. Keep the Correctness finding private while manual review is open. Stop after answering. |
+| “Where did we stop?” after a session handoff | Use the new status request. Read saved progress and verification first, then check the user's original choices against the current stack. Report the smoke result, review progress and gaps. Keep the Correctness finding private while manual review is open. Stop after answering. |
+| Context compacts during that status request. The host snapshot shows a newer receipt head but lacks its diff | Stay in [read-only recovery](../skills/deku/workflows/pr-review/recovery.md#reconcile-the-stack). Record the observed head and changed coverage in verification. Update progress and the overview. Report which results cover the old pair and which interactions need another review. Keep the finding private. “I need the new diff to refresh the smoke check. I can read PR diffs and existing check results. I can't run code or post or edit reviews. I'll resume only when you ask.” |
 | “Walk me through the receipt reader.” | Follow the source path and answer without exposing the held finding or loading Discussion. Silence about disclosure is not a skip. |
 | “Show me the Correctness result now; I'm still looking at the rest.” | Share the available result covered by the request. Keep manual review open. |
 | “I'm done. I left one comment on the PR, and my question here was private.” | Show the remaining independent findings without asking again. Account for the published comment without reposting it and keep the private question out of the proposal. |
@@ -443,7 +448,7 @@ Check the previews below because the public reply must omit the member identifie
 | --- | --- |
 | “That finding looks right.” | Agreement with a finding posts nothing. Explain what confidence is missing without the Standards result. |
 | “Waive Standards for this stack.” | Record the waiver, without treating it as coverage or permission to post. |
-| “Submit only the Request changes review on `receipts#81` as shown.” | Save the exact shown text, destination and verdict with the scoped reply, using durable originals or private exact copies. After preflight, submit only that review and confirm it on the host. Leave `display#12` untouched. |
+| “Submit only the Request changes review on `receipts#81` as shown.” | Save the exact shown text, destination and verdict with the scoped reply, using durable originals or private exact copies. Even in this session, take the exclusive claim before reading progress and verification for preflight. After preflight, submit only that review and confirm it on the host. Leave `display#12` untouched. |
 | “Add the note on `display#12` to my pending review, but don't post the old comment.” | Account for the full bundle, then add only the authorized note if the operation leaves it pending. Hold if an existing comment is inaccessible. If later asked to post just the new note, stop if the host would also publish the old one. |
 | Two sessions read the same pending version before adding the one authorized note | Require the host to match that version in the write or guarantee at most one addition across sessions without overwriting text. Otherwise leave the review unchanged. |
 | The user edits a pending comment after authorizing a replacement | Keep the user's newer text. Show what changed and seek fresh authorization if they still want the edit. Even if a fresh read matches, hold if the write could overwrite a later change. |
@@ -470,7 +475,7 @@ Check the previews below because the public reply must omit the member identifie
 | Two sessions try to continue publication before either records the next attempt | Only the session that takes the exclusive local claim can proceed to preflight and send. The other holds. An abandoned claim can be recovered only after ownership is resolved, and the next owner still reconciles every unresolved attempt before sending. |
 | On return before the first attempt for `display#12`, only the proposal version and approval reply survive | The current pending text does not establish what the user saw. Show the exact proposal again and get fresh authorization before attempting submission. |
 | “The connection dropped. Check what happened first.” An attempt for `display#12` was recorded before the call. There is no response or visible post | Reconcile the attempt and stop. The record cannot show whether the call ran or is still in flight. Leave its outcome unknown. Do not retry on absence alone. |
-| “Resume submission.” The new `receipts#81` head removes the reader `display#12` needs | Share the new smoke result immediately. Pause before sending reviewers back. Discuss reporting the blocker, waiting for a fix or proceeding. Hold the affected submission for fresh authorization. |
+| “Resume submission.” The new `receipts#81` head removes the reader `display#12` needs | Under the exclusive claim, reconcile from the checkpoint. Refresh the affected smoke check and share the result immediately. Pause before sending reviewers back. Discuss reporting the blocker, waiting for a fix or proceeding. Hold the affected submission for fresh authorization. |
 | Before the second attempt, a changed receipt contract invalidates the evidence behind the authorized `display#12` comment, even though its proposed text and location are unchanged | Hold the second submission. Renew the affected review evidence and conclusions across both PRs, record any remaining gap and update the proposal before asking for fresh authorization. Keep the first confirmed outcome; never repeat it. |
 | “Check the author's fix against the original findings.” | Reuse unaffected results and reassess the changed path. Report which findings remain. Follow-up does not resume submission, even if some permission still applies. |
 | “That's enough. Close the review without posting the rest.” | Record the outcome and remaining pending work, and follow the private closure choices. Leave the host unchanged. No merge is needed. |
