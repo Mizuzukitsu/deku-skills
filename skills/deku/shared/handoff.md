@@ -1,5 +1,9 @@
 # Session handoff
 
-Save decisions, progress, evidence, outstanding work and the next action. Briefly explain why a fresh session would help. Give the user a short request to copy that names the work and repository. For example: `/skill:deku Continue planning password recovery in accounts`.
+Update the overview, progress and verification. Check that the [original decisions and limits](workspace.md#record-exchanges), evidence, outstanding work and next action are recoverable from the private workspace. Flag any gaps, including links another host can't open.
 
-Let the user open the new session. If they stay here, continue without asking again. The session choice leaves permissions and independent subagent requirements unchanged.
+Briefly explain why a fresh session would help. Give the user a plain request to copy, naming the repository, pipeline and next step. Include the private location if needed.
+
+> Use Deku to continue planning password recovery in accounts from the password-recovery pipeline. Keep the existing limits.
+
+Let the user open the new session. If they stay here, continue without asking again. A handoff leaves permissions and independence requirements unchanged.

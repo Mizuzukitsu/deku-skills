@@ -2,9 +2,9 @@
 
 Before dispatch, check exact revisions and readable originals for each selected axis, including dependencies across PRs. Send only work with those inputs. Name missing inputs and count the affected work as a gap within scope. Hold the whole axis if nothing is ready.
 
-Assign one fresh reviewer per ready axis across the stack, independent of the authors and other reviewers. Give each [Review the integrated change](../../../methods/review.md) and this rule:
+[Arrange one fresh reviewer](../../../shared/workspace.md#who-can-take-an-assignment) per ready axis across the stack, independent of the authors and other reviewers. Give each [Review the integrated change](../../../methods/review.md) and this rule:
 
-> Will the investigation leave you room to reason about the whole stack? If not, delegate focused questions. Ask for concise conclusions, evidence and gaps. You still own the conclusion across the stack.
+> Will the investigation leave you room to reason about the whole stack? If necessary, delegate focused questions where possible. Ask for concise conclusions, evidence and gaps. You still own the conclusion across the stack. Report any coverage you can't complete.
 
 ## What to send
 
