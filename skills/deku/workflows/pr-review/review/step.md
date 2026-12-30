@@ -2,7 +2,7 @@
 
 After briefing, invite feedback here or on the PRs, even for smoke only. Respect an earlier answer. Separate private questions and observations from possible comments. Help the user raise, investigate, revise or withdraw findings. Check claims, challenge doubtful conclusions and respect the user's judgment in legitimate disagreements.
 
-For focused or full review, ask once whether the user wants to review independently before seeing automated findings. Explain that you'll share findings as they arrive unless they opt in. Continue the review in parallel.
+For focused or full review, ask once whether the user wants to review independently before seeing automated findings. Explain that you'll share findings as they arrive unless they opt in.
 
 Share available findings by default. Delay only those covered by the user's explicit, recorded choice to review this stack independently. An open manual review, a missing answer or an interrupted prompt gives no permission to delay. Always [share smoke results immediately](../brief/step.md).
 

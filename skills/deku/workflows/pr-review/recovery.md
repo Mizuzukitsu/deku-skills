@@ -10,7 +10,7 @@ Check each PR's identity, head, target branch and target revision, review inputs
 
 [Account for evidence](../../shared/recovery.md#account-for-evidence). Mark affected publication authorization stale, including when context, inline locations, pending content or audience changes. Keep unaffected permission within its original conditions.
 
-Reconstruct [disclosure choices](review/step.md#manual-review-and-disclosure) from the user's original answers and the [private handoff](review/step.md#handoff-for-discussion), separately from manual review progress. Preserve valid choices, scoped requests and prior disclosures without repeating the offer. If an old record only says “open”, share available findings.
+Reconstruct [disclosure choices](review/step.md#manual-review-and-disclosure) from the user's original answers and the [private handoff](review/step.md#handoff-for-discussion), separately from manual review progress. Check for an applicable opt-in even when an older handoff only says “open”. Preserve valid choices, scoped requests and prior disclosures without repeating the offer.
 
 Apply the disclosure rule to every answer, including status. Report host observations, publication status, current smoke results, review progress and evidence gaps. For status only, [answer and stop](../../shared/recovery.md#status-only).
 
