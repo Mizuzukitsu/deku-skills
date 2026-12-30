@@ -6,13 +6,13 @@ For status or a return to active work, [reconcile the plan](recovery.md#reconcil
 
 For an explicit stop or a Retrospective, see [Closure and Retrospective](#closure-and-retrospective). A pause or interruption leaves the pipeline open without cleanup.
 
-Before you set up or run a check, follow [Check safety](../../methods/check.md#check-safety). Give this instruction to every delegate who might run one.
+Follow [Check safety](../../methods/check.md#check-safety) before setup, checks or any assignment that could involve them, and on any reported incident.
 
-Tell the user promptly about access incidents, even blocked attempts. Explain what happened and what’s unknown without sharing sensitive details. Report reruns separately.
+If a finding could affect another Feature or an existing plan, [assess it immediately](../../shared/coordination.md#act-on-discoveries) before opening other branches.
 
 ## Design
 
-Create a private workspace for new work and start [Design](design/step.md). If the user agrees no change is needed, [start early closure](close/step.md).
+For a new change, [check connections](../../shared/coordination.md#discover-connections) if the request or overviews suggest an Epic or dependency. [Reconsider the route](../../SKILL.md#reconsider-a-feature). If staying in Feature, create a private workspace and start [Design](design/step.md). If the user agrees no change is needed, [start early closure](close/step.md).
 
 Otherwise, agree on one Specification and record any separate execution permission. Recommend [a fresh session](../../shared/handoff.md) for planning so the Specification can replace the exploratory discussion. Stop here with nothing running.
 

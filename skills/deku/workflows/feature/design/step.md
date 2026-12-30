@@ -12,6 +12,8 @@ In your first response about a new change, restate the problem and begin discuss
 
 ## Interview the user
 
+[Reconsider the route](../../../SKILL.md#reconsider-a-feature) as scope changes. [Check connections](../../../shared/coordination.md#discover-connections) only for evidence of an existing Epic or a dependency on separate work.
+
 Work through concrete cases together. Follow [Asking questions](../../../methods/ask-questions.md) in every round, including when showing examples or refining wording. Investigate what you can discover yourself. Group independent questions. When an answer could change another question or its options, wait for the answer first. Reconsider what to ask after each round.
 
 Before proposing a fix, explain what still differs and why it matters. If the evidence doesn't justify a change, explain any uncertainty and recommend stopping product work. Ask only whether to stop and wait for the user's decision.
@@ -40,6 +42,8 @@ A small change should have a small Specification.
 ## Agree on the design
 
 When every consequential decision is settled or explicitly delegated, have a fresh subagent [read the Specification as an implementer](../../../methods/read-specification.md). Give it the Specification and access to the repository without explaining what you intended. Wait for its findings. Resolve them against the agreed decisions and bring genuinely unresolved choices back to the user. Update the Specification before presenting it.
+
+For linked work, [check shared context](../../../shared/coordination.md#check-shared-context) before seeking agreement. Resolve any impact on the Specification first.
 
 Present the whole design in brief and link the Specification. Include scope, acceptance conditions, engineering choices, assumptions, delegated decisions and proposed checks. Lead with how the change will work. Highlight material changes since the last discussion and explain their effects. Where wording itself matters, show the changed passages. Ask for explicit agreement to this design.
 
