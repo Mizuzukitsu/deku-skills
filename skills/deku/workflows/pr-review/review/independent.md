@@ -8,6 +8,8 @@ Before dispatch, check exact revisions and readable originals for each selected 
 
 ## What to send
 
+Give reviewers and focused delegates a private return path and the [disclosure limits](step.md#manual-review-and-disclosure). Keep withheld findings and evidence out of user-visible updates and replies, even in a separate session the user opens. If the session can't protect them, defer that assignment and explain the gap.
+
 Give each reviewer these inputs. Have them supply the same for each focused delegate's question:
 
 - Confirmed scope, assigned question, limits and known gaps.

@@ -12,7 +12,9 @@ Link the approved version and selection to durable, readable originals of the ex
 
 Only a request to publish starts or resumes submission. Before preflight, take an exclusive claim for this pipeline in one atomic operation shared by all sessions, including across hosts. Generate and record a unique owner ID when taking the claim.
 
-Stop and explain if another owner is active, ownership is unclear or exclusivity is unavailable. Reclaim only when the prior owner can no longer send and recovery is exclusive. Only the owner releases the claim, once finished sending and after recording every outcome or unresolved attempt durably.
+Stop and explain if another owner is active, ownership is unclear or exclusivity is unavailable. Under the claim, confirm you can read and update the same current, durable authorization and submission records as every other owner. Stop if you can’t establish that.
+
+Reclaim only when the prior owner can no longer send and recovery is exclusive. Only the owner releases the claim, once finished sending and after recording every outcome or unresolved attempt durably.
 
 Under the claim, immediately before each submission:
 

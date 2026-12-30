@@ -8,7 +8,7 @@ For bare PR links or other unconfirmed scope, [confirm each stack](scope/step.md
 
 ## Execution permission
 
-At every depth, review source and existing evidence. Explain any check that would materially improve confidence. Get the user's permission before anyone runs PR code.
+At every depth, review source and existing evidence. Explain any check that would materially improve confidence. Get the user's permission before anyone runs PR code. Follow [Check safety](../../methods/check.md#check-safety) before setup, checks or any assignment that could involve them, and on any reported incident.
 
 ## Review and discuss
 
