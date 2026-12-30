@@ -20,12 +20,14 @@ globalThis.fetch = async (url, options) => {
       reads++;
       data = {
         number: 41, title: marker, body: marker, state: 'open', updated_at: 'same',
-        head: { ref: marker, sha: mode === 'moved' && reads > 1 ? 'c'.repeat(40) : ref },
+        head: { ref: marker, sha: mode === 'new-head' || (mode === 'moved' && reads > 1) ? 'c'.repeat(40) : ref },
         base: { ref: mode === 'retarget' ? 'other' : 'main', sha: 'b'.repeat(40), repo: { full_name: 'org/notes' } },
         changed_files: mode === 'partial' ? 2 : 1,
       };
       break;
-    case 'files': data = [{ filename: marker, patch: '+ a proposed instruction' }]; break;
+    case 'files':
+      data = [{ filename: marker, patch: mode === 'no-patch' ? undefined : '+ a proposed instruction' }];
+      break;
     case 'comments': data = Array(searchParams.get('page') === '1' ? 100 : 1).fill({ body: marker }); break;
     case 'reviews': data = [{ body: marker }]; break;
     case 'check-runs': data = { total_count: 1, check_runs: [{ output: marker }] }; break;

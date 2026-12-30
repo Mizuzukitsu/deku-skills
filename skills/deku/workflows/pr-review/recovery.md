@@ -22,6 +22,8 @@ Keep follow-up read-only: compare the author's replies and changes with the orig
 
 ## Renew affected review
 
+Compare fresh pins and evidence digests. Reuse an earlier snapshot only if the inputs and permissions still match. The [bundled runner](isolation.md) keeps reports on their own snapshot. If inputs changed, compare through a trusted isolated service that supports both versions or review the affected work afresh within existing limits. In the latter case, record the missing comparison and leave any conclusions that require it unresolved.
+
 Keep unaffected evidence, findings and decisions. If changed inputs could affect the smoke results, explanation or review depth, [revisit the briefing and depth decision](brief/step.md). Refresh only the affected parts. Pause here while the choice is open or if the user decides to wait.
 
 Agree on any scope or depth change before adding work. For focused or full review, [renew independent review](review/independent.md) only for affected findings and coverage within the agreed scope and selected axes.

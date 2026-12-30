@@ -13,7 +13,7 @@ For each reviewer and focused delegate, have the [isolated runner](../isolation.
 - [Review material](../workflow.md#review-material) from the trusted installation.
 - Confirmed scope, assigned question, limits and known gaps.
 - Exact head, target branch and target revision for each required PR, the stack combination and readable original evidence.
-- For renewed work, the prior report, relevant evidence, changed inputs and limits on what to revisit.
+- For renewed work, relevant evidence, changed inputs, limits on what to revisit and the prior report when [comparison is supported](../recovery.md#renew-affected-review).
 - User questions or other reviewers' findings only when necessary.
 
 Give both reviewers and focused delegates only the applicable axis method and inputs:

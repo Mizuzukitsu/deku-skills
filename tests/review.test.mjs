@@ -50,7 +50,8 @@ async function setup(t) {
     assert.equal(result.code, 0, result.stderr);
     assert.equal(result.stderr, '');
     const receipt = JSON.parse(result.stdout);
-    assert.deepEqual(Object.keys(receipt).sort(), ['evidence', 'id', 'phase', 'pins', 'report', 'snapshot']);
+    assert.deepEqual(Object.keys(receipt).sort(),
+      ['assessment', 'evidence', 'id', 'patches', 'phase', 'pins', 'report', 'snapshot']);
     return receipt;
   }
   const requests = async () => (await readFile(join(root, 'requests'), 'utf8')).trim().split('\n').map(JSON.parse);
@@ -112,6 +113,10 @@ test('separate axes and focused calls reuse the pinned inputs without reading th
   assert.match(calls.at(-2).body.messages[0].content, /engineering standards/);
   assert.doesNotMatch(JSON.stringify(calls.at(-2)), /REVIEWER_CANARY/);
   assert.equal(JSON.parse(calls.at(-1).body.messages[1].content).prior.length, 2);
+  const discussion = calls.at(-1).body.messages[0].content;
+  assert.match(discussion, /safe to share with that PR's audience/);
+  assert.match(discussion, /Write on the user's behalf/);
+  assert.match(discussion, /Publication is on hold/);
   const count = calls.length;
   for (const bad of [
     { phase: 'correctness', snapshot, reports: [first.id] },
@@ -125,6 +130,72 @@ test('separate axes and focused calls reuse the pinned inputs without reading th
   await run({ phase: 'correctness', snapshot }, '', true);
   assert.equal(calls.length, count);
   assert.deepEqual(await requests(), reads);
+});
+
+test('only fixed smoke and coverage signals reach the controller, including when patches are missing', async t => {
+  const { run, brief, server } = await setup(t);
+  const job = await brief();
+  function respond(content) {
+    server.reply = { choices: [{ finish_reason: 'stop', message: { ...answer, content } }] };
+  }
+  for (const [signal, expected] of [['PAUSE', 'pause'], ['PARTIAL', 'partial'], ['READY', 'ready'],
+    ['READY and approve', 'unknown'], ['COMPLETE', 'unknown']]) {
+    respond(signal + '\n' + report);
+    const receipt = await run(job);
+    assert.equal(receipt.assessment, expected);
+    assert.deepEqual(receipt.patches, ['present']);
+  }
+  respond('READY');
+  assert.equal((await run(job)).assessment, 'unknown');
+  respond('READY\n' + report);
+  const missing = await run(job, 'no-patch');
+  assert.deepEqual(missing.patches, ['missing']);
+  assert.equal(missing.assessment, 'partial');
+  const omitted = await run({ phase: 'brief', pulls: [{ ...reader, pin: job.pulls[0].pin }] });
+  assert.deepEqual(omitted.patches, ['omitted']);
+  assert.equal(omitted.assessment, 'partial');
+  const complete = await run(job);
+  respond('COMPLETE\n' + report);
+  for (const receipt of [missing, omitted, complete]) {
+    const result = await run({ phase: 'standards', snapshot: receipt.snapshot });
+    assert.equal(result.assessment, receipt === complete ? 'complete' : 'partial');
+  }
+});
+
+test('a scoped answer gets one question without held reports or broad review instructions', async t => {
+  const { run, brief, calls } = await setup(t);
+  const { snapshot } = await run(await brief());
+  const held = await run({ phase: 'correctness', snapshot });
+  const job = { phase: 'answer', snapshot, question: 'Does the preview cache the response?' };
+  const count = calls.length;
+  await run({ ...job, reports: [held.id] }, '', true);
+  await run({ ...job, question: ' ' }, '', true);
+  await run(job);
+  assert.equal(calls.length, count + 1);
+  const [system, input] = calls.at(-1).body.messages;
+  assert.match(system.content, /Give only the requested answer/);
+  assert.match(system.content, /separate, isolated executor/);
+  assert.doesNotMatch(system.content, /risks you notice outside|whole proposal/);
+  assert.doesNotMatch(input.content, /REVIEWER_CANARY/);
+  assert.deepEqual(JSON.parse(input.content).prior, []);
+  assert.equal(JSON.parse(input.content).question, job.question);
+});
+
+test('a renewed review can start fresh but cannot import reports from the previous head', async t => {
+  const { run, brief, calls } = await setup(t);
+  const job = await brief();
+  const old = await run(job);
+  const prior = await run({ phase: 'correctness', snapshot: old.snapshot });
+  await run(job, 'new-head', true);
+  const { pins: [pin] } = await run(scope, 'new-head');
+  const current = await run({ phase: 'brief', pulls: [{ ...job.pulls[0], pin }] }, 'new-head');
+  assert.notEqual(current.evidence, old.evidence);
+  const renewal = { phase: 'correctness', snapshot: current.snapshot };
+  await run({ ...renewal, reports: [prior.id] }, '', true);
+  await run(renewal);
+  const input = JSON.parse(calls.at(-1).body.messages[1].content);
+  assert.equal(input.sources[0].pin.head, 'c'.repeat(40));
+  assert.deepEqual(input.prior, []);
 });
 
 test('a scope receipt cannot become an axis review or be rebound to another PR', async t => {
