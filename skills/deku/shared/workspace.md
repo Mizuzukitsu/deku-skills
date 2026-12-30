@@ -1,5 +1,7 @@
 # Workspace
 
+For [isolated PR Review](../workflows/pr-review/workflow.md#review-material), the coordinator owns the records. Keep review text, including reports and copies made for handoff, inside isolation. In overviews, checkpoints and other records that privileged agents read, store only trusted metadata and references. Inspect originals and reconcile older records inside isolation. Give readers only their assigned inputs and guidance through the isolated channel.
+
 In the [private location](../SKILL.md#capabilities), create a directory under `pipelines/` when the workflow starts a new pipeline. Give it a short, descriptive name. Keep each pipeline's decisions and permissions separate.
 
 When archiving, reuse the archive made as agreed or create `archived/YYYY/MM/<pipeline>/` there by closure date. Choose a distinct name if needed to protect earlier work. For an Epic, keep its stable name and resolve any collision before proceeding. Record the path in `progress.md`.
@@ -51,15 +53,15 @@ Connect each dispatch to the recipient's own report and evidence. For decisions 
 
 ## Who can take an assignment
 
-You can investigate, implement, correct and run ordinary checks yourself within permission. Follow the same methods, safety rules and evidence requirements. Work in sequence if parallel work is unavailable.
+Within permission, you can investigate, implement, correct and run ordinary checks yourself. In PR Review, follow [execution permission](../workflows/pr-review/workflow.md#execution-permission) even for a routine check. Follow the same methods, safety rules and evidence requirements. Work in sequence if parallel work is unavailable.
 
-When a step, project or user requires a separate participant or fresh context, preserve that requirement. Use an eligible agent or arrange a separate session with the user. Provide the same assignment, permitted inputs and private return path. Check independence and the returned evidence before counting the result. Changing sessions alone never makes an author an independent reviewer.
+When a step, project or user requires a separate participant or fresh context, preserve that requirement. Use an eligible agent or arrange a separate session with the user. Provide the same assignment, permitted inputs and private return path. For PR Review, use only [isolated readers](../workflows/pr-review/review/independent.md). Check independence and the returned evidence before counting the result. Changing sessions alone never makes an author an independent reviewer.
 
 If you can't obtain a required result, record what's missing, explain the impact and ask whether to arrange another participant or pause the affected work. Keep other authorized work moving. Respect explicit skips only where allowed. A skipped or missing result never counts as completed.
 
 ## What reached each agent
 
-Give each fresh agent a readable path to this file and have it read Workspace once before starting. Confirm access to the private workspace within permission. Supply paths to its original inputs and guidance that work from its checkout. Have it read what applies. Recover missing inputs before relying on the result.
+Outside isolated PR Review, give each fresh agent a readable path to this file and have it read Workspace once before starting. Confirm access to the private workspace within permission. Supply paths to its original inputs and guidance that work from its checkout. Have it read what applies. Recover missing inputs before relying on the result.
 
 For recovery, resolving a finding or meeting a project requirement, keep the details you need about each assignment, what reached the agent and what it returned. Identify any gaps.
 

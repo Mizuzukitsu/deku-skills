@@ -1,6 +1,6 @@
 # Session handoff
 
-Update the overview, progress and verification. Check that the [original decisions and limits](workspace.md#record-exchanges), evidence, outstanding work and next action are recoverable from the private workspace. For links the next session can't open, keep the reference and save an exact private copy of the original while available and permitted. Flag remaining gaps.
+Update the overview, progress and verification. Check that the [original decisions and limits](workspace.md#record-exchanges), evidence, outstanding work and next action are recoverable from the private workspace. For links the next session can't open, keep the reference and save an exact private copy of the original while available and permitted. For PR Review, preserve copies [inside isolation](workspace.md#workspace) and pass only trusted references. Flag remaining gaps.
 
 Briefly explain why a fresh session would help. Give the user a plain request to copy, naming the repository, pipeline and next step. Include the private location if needed.
 
