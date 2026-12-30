@@ -10,6 +10,7 @@ Assign one fresh reviewer per ready axis across the stack, independent of the au
 
 Give each reviewer these inputs. Have them supply the same for each focused delegate's question:
 
+- A readable link to [Review material](../workflow.md#review-material) to follow before opening any sources.
 - Confirmed scope, assigned question, limits and known gaps.
 - Exact head, target branch and target revision for each required PR, the stack combination and readable original evidence.
 - For renewed work, the prior report, relevant evidence, changed inputs and limits on what to revisit.
@@ -18,8 +19,8 @@ Give each reviewer these inputs. Have them supply the same for each focused dele
 Give both reviewers and focused delegates only the applicable axis method and inputs:
 
 - [Correctness](../../../methods/review-correctness.md): the pinned change, related changes and evidence of affected behavior across the stack.
-- [Specification](../../../methods/review-specification.md): authoritative sources such as a Specification, ticket, design or PR description. Flag gaps or uncertain authority.
-- [Standards](../../../methods/review-standards.md): each PR's applicable standards and original repository guidance.
+- [Specification](../../../methods/review-specification.md): sources authoritative for product requirements, such as a Specification, ticket, design or PR description. Flag gaps or uncertain authority.
+- [Standards](../../../methods/review-standards.md): each PR's established standards and original repository guidance, with proposed edits identified separately.
 
 Give reviewers and their delegates these limits. Pass on [execution permission](../workflow.md#execution-permission) only if it covers that agent and check.
 
@@ -27,4 +28,4 @@ Give reviewers and their delegates these limits. Pass on [execution permission](
 
 ## Results
 
-Link original reports and evidence in the [private handoff](step.md#handoff-for-discussion). For each selected axis on this stack, distinguish completed reviews, including those with no findings, from partial, unfinished or unavailable work and agreed exclusions. Record what remains unverified. Explain gaps and their consequences while keeping withheld findings private.
+Link original reports and evidence in the [private handoff](step.md#handoff-for-discussion). For each selected axis on this stack, distinguish completed reviews, including those with no findings, from partial, unfinished or unavailable work and agreed exclusions. Record what remains unverified. Explain gaps and their consequences under the [disclosure rule](step.md#manual-review-and-disclosure).

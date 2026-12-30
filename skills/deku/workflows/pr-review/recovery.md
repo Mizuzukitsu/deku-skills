@@ -10,7 +10,9 @@ Check each PR's identity, head, target branch and target revision, review inputs
 
 [Account for evidence](../../shared/recovery.md#account-for-evidence). Mark affected publication authorization stale, including when context, inline locations, pending content or audience changes. Keep unaffected permission within its original conditions.
 
-Apply the saved manual review state and [disclosure choices](review/step.md#manual-review-and-disclosure) to every answer. Report host observations, publication status, current smoke results, review progress and evidence gaps. Keep withheld findings private. For status only, [answer and stop](../../shared/recovery.md#status-only).
+Reconstruct [disclosure choices](review/step.md#manual-review-and-disclosure) from the user's original answers and the [private handoff](review/step.md#handoff-for-discussion), separately from manual review progress. Preserve valid choices, scoped requests and prior disclosures without repeating the offer. If an old record only says “open”, share available findings.
+
+Apply the disclosure rule to every answer, including status. Report host observations, publication status, current smoke results, review progress and evidence gaps. For status only, [answer and stop](../../shared/recovery.md#status-only).
 
 ## Continue on request
 
@@ -26,4 +28,4 @@ Agree on any scope or depth change before adding work. For focused or full revie
 
 Update the private [handoff](review/step.md#handoff-for-discussion) with current evidence and per-axis coverage. Distinguish renewed results, missing in-scope results and agreed exclusions. Keep manual input and disclosure decisions intact through renewal and waivers.
 
-Return current findings and evidence, held conclusions and coverage gaps. Withhold conclusions that still depend on stale evidence, even after a waiver.
+Report coverage gaps and share current findings and evidence under the [disclosure rule](review/step.md#manual-review-and-disclosure). Withhold conclusions that still depend on stale evidence, even after a waiver.
