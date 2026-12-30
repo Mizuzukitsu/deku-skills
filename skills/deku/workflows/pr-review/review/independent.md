@@ -4,13 +4,13 @@ Before dispatch, check exact revisions and readable originals for each selected 
 
 Assign one fresh reviewer per ready axis across the stack, independent of the authors and other reviewers. Give each [Review the integrated change](../../../methods/review.md) and this rule:
 
-> Will the investigation leave you room to reason about the whole stack? If not, delegate focused questions. Ask for concise conclusions, evidence and gaps. You still own the conclusion across the stack.
+> If a focused question needs another reviewer, flag the gap in your report. The coordinator can assign a separate reader within the agreed limits. You still own the conclusion across the stack.
 
 ## What to send
 
-Give each reviewer these inputs. Have them supply the same for each focused delegate's question:
+For each reviewer and focused delegate, have the [isolated runner](../isolation.md) supply these inputs in order:
 
-- A readable link to [Review material](../workflow.md#review-material) to follow before opening any sources.
+- [Review material](../workflow.md#review-material) from the trusted installation.
 - Confirmed scope, assigned question, limits and known gaps.
 - Exact head, target branch and target revision for each required PR, the stack combination and readable original evidence.
 - For renewed work, the prior report, relevant evidence, changed inputs and limits on what to revisit.
@@ -22,9 +22,9 @@ Give both reviewers and focused delegates only the applicable axis method and in
 - [Specification](../../../methods/review-specification.md): sources authoritative for product requirements, such as a Specification, ticket, design or PR description. Flag gaps or uncertain authority.
 - [Standards](../../../methods/review-standards.md): each PR's established standards and original repository guidance, with proposed edits identified separately.
 
-Give reviewers and their delegates these limits. Pass on [execution permission](../workflow.md#execution-permission) only if it covers that agent and check.
+Give reviewers and their delegates these limits. Keep [execution permission](../workflow.md#execution-permission) separate.
 
-> Inspect code, tests and existing CI results read-only. Flag checks that would materially improve confidence. Run PR code only with the user's permission. Get the user's agreement through the coordinator before expanding your assignment.
+> Inspect the supplied code, tests and CI results. Flag checks that would materially improve confidence and any missing evidence. Stay within the assignment. Only the user can agree to expand it through the coordinator.
 
 ## Results
 
